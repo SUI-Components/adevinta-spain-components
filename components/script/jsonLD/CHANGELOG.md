@@ -1,5 +1,14 @@
 # CHANGELOG
 
+# 1.5.0 (2026-12-09)
+
+
+### Bug Fixes
+
+* escape html sensitive characters in the inlined json ([cf8b117](https://github.com/SUI-Components/adevinta-spain-components/commit/cf8b117344a76419da8e449476ea3745748ed5c5))
+
+
+
 # 1.4.0 (2022-10-27)
 
 
@@ -33,6 +42,3 @@
 ### Features
 
 * **script/jsonLD:** json ld script loader ([39d4b65](https://github.com/SUI-Components/adevinta-spain-components/commit/39d4b65d4d28da2eada3dbdc1c4c3771842acfbc))
-
-
-
